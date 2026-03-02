@@ -1,0 +1,24 @@
+[project]
+name = "process-resume-banks"
+version = "0.1.0"
+description = "CLI tool to parse Santander Rio VISA credit card PDF statements into CSV"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pdfplumber>=0.11",
+]
+
+[project.scripts]
+process-resume-banks = "process_resume_banks.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
